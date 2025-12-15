@@ -17,6 +17,9 @@ public class RollCounter
             {".@@@@@@@@."},
             {"@.@.@@@.@."}
         };
-        
+        foreach(string emptySpace in paperRolls)
+        {
+            
+        }
     }
 }
