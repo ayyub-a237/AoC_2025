@@ -1,0 +1,14 @@
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\bin\Debug\net9.0\Day4.exe
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\bin\Debug\net9.0\Day4.deps.json
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\bin\Debug\net9.0\Day4.runtimeconfig.json
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\bin\Debug\net9.0\Day4.dll
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\bin\Debug\net9.0\Day4.pdb
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.AssemblyInfoInputs.cache
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.AssemblyInfo.cs
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.csproj.CoreCompileInputs.cache
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.dll
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\refint\Day4.dll
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.pdb
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\Day4.genruntimeconfig.cache
+C:\Users\ayyub.arshad\OneDrive - CGI\C# Practice\Advent of Code\Day4\obj\Debug\net9.0\ref\Day4.dll

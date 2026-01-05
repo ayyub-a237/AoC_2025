@@ -18,8 +18,6 @@ public class IdChecker
         foreach (string ID in IDs)
         {
             string[] parts = ID.Split('-');
-            string stringLower = parts[0];
-            string stringUpper = parts[1];
             long lower = long.Parse(parts[0]);
             long upper = long.Parse(parts[1]);
             newList.Add((lower, upper));
